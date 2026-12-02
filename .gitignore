@@ -1,0 +1,15 @@
+# DEAM dataset and its manual (third-party; download separately)
+archive/
+manual.pdf
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Large derived data (regenerate with the scripts; see BASELINE.md "Reproduce")
+data/extracted_features/
+data/rich_features.csv
+
+# Temporary render output
+report/render/
